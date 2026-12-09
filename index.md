@@ -31,7 +31,7 @@ programming language. It is currently home to a layered architecture of packages
     - Rule-based simplification for further simplification
     - Polynomial-normalization (i.e. use polynomial algebra to expand expressions)
 
-- Layer 1: [**TermInterface.jl**](https://github.com/JuliaSymbolics/TermInterface.jl) -- Shared generic interface for symbolic expressions, used by SymbolicUtils.jl, Symbolics.jl, and Metatheory.jl.
+- Layer 1: [**TermInterface.jl**](https://github.com/JuliaSymbolics/TermInterface.jl) -- Shared generic interface for symbolic expressions. SymbolicUtils.jl and Symbolics.jl use TermInterface 2.
     - Definition of general functions for fast primitive manipulation of symbolic expressions.
     - Define methods for your expression types for the functions in this interface to make them usable with TermInterface-compatible tools.
 
@@ -40,13 +40,13 @@ programming language. It is currently home to a layered architecture of packages
 
 JuliaSymbolics is also home to packages that are not layers of the stack above:
 
-- [**Metatheory.jl**](https://github.com/JuliaSymbolics/Metatheory.jl) -- General purpose algebraic metaprogramming and e-graph rewriting on TermInterface-compatible expressions
+- [**Metatheory.jl**](https://github.com/JuliaSymbolics/Metatheory.jl) -- General purpose algebraic metaprogramming and e-graph rewriting. Released Metatheory uses the TermInterface 0.3 API and is not installable with current SymbolicUtils.jl or Symbolics.jl.
     - A powerful expression rewriting system and first-class pattern matching engine, based on the pattern matcher in the [SICM book](https://mitpress.mit.edu/9780262028967/structure-and-interpretation-of-classical-mechanics/).
     - An eDSL (domain specific language) to define different kinds of symbolic rewrite rules.
     - A flexible library of rewriter combinators.
     - E-graph rewriting (equality saturation) system and pattern matcher, inspired from the [egg library](https://egraphs-good.github.io/)
     - Backtracking and non-deterministic term rewriting using e-graphs.
-    - Features available as generic as possible: rewrite on Julia native `Expr`, Symbolics.jl expressions or any expression satisfying [TermInterface.jl](https://github.com/JuliaSymbolics/TermInterface.jl).
+    - Features available as generic as possible within the TermInterface 0.3 API used by the released package.
 
 ## Extension Ecosystem
 
