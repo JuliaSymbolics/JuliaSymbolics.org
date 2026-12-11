@@ -124,7 +124,19 @@
 </li>
 </ul>
 </li>
-<li><p>Layer 1: <a href="https://github.com/JuliaSymbolics/Metatheory.jl"><strong>Metatheory.jl</strong></a> – General purpose algebraic metaprogramming and symbolic computation library.</p>
+<li><p>Layer 1: <a href="https://github.com/JuliaSymbolics/TermInterface.jl"><strong>TermInterface.jl</strong></a> – Shared generic interface for symbolic expressions. SymbolicUtils.jl and Symbolics.jl use TermInterface 2.</p>
+<ul>
+<li><p>Definition of general functions for fast primitive manipulation of symbolic expressions.</p>
+</li>
+<li><p>Define methods for your expression types for the functions in this interface to make them usable with TermInterface-compatible tools.</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="related_packages"><a href="#related_packages" class="header-anchor">Related Packages</a></h2>
+<p>JuliaSymbolics is also home to packages that are not layers of the stack above:</p>
+<ul>
+<li><p><a href="https://github.com/JuliaSymbolics/Metatheory.jl"><strong>Metatheory.jl</strong></a> – General purpose algebraic metaprogramming and e-graph rewriting. Released Metatheory uses the TermInterface 0.3 API and is not installable with current SymbolicUtils.jl or Symbolics.jl.</p>
 <ul>
 <li><p>A powerful expression rewriting system and first-class pattern matching engine, based on the pattern matcher in the <a href="https://mitpress.mit.edu/9780262028967/structure-and-interpretation-of-classical-mechanics/">SICM book</a>.</p>
 </li>
@@ -136,15 +148,7 @@
 </li>
 <li><p>Backtracking and non-deterministic term rewriting using e-graphs.</p>
 </li>
-<li><p>Features available as generic as possible: rewrite on Julia native <code>Expr</code>, Symbolics.jl expressions or any expression satisfying <a href="https://github.com/JuliaSymbolics/TermInterface.jl">TermInterface.jl</a>.</p>
-</li>
-</ul>
-</li>
-<li><p>Layer 0: <a href="https://github.com/JuliaSymbolics/TermInterface.jl"><strong>TermInterface.jl</strong></a> – Shared generic interface for symbolic expressions.</p>
-<ul>
-<li><p>Definition of general functions for fast primitive manipulation of symbolic expressions.</p>
-</li>
-<li><p>Define methods for your expression types for the functions in this interface to use <a href="https://github.com/JuliaSymbolics/Metatheory.jl">Metatheory.jl</a> features on any expression type.</p>
+<li><p>Features available as generic as possible within the TermInterface 0.3 API used by the released package.</p>
 </li>
 </ul>
 </li>
@@ -209,7 +213,7 @@
 </ul>
 <div class="page-foot">
   <div class="copyright">
-    &copy; Shashi Gowda, Yingbo Ma, Chris Rackauckas. Last modified: June 21, 2024. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl and <a href="https://julialang.org/">The Julia Programming Language</a></a>.
+    &copy; Shashi Gowda, Yingbo Ma, Chris Rackauckas. Last modified: December 11, 2026. Website built with <a href="https://github.com/tlienart/Franklin.jl">Franklin.jl and <a href="https://julialang.org/">The Julia Programming Language</a></a>.
   </div>
 </div>
 </div><!-- CONTENT ENDS HERE -->
