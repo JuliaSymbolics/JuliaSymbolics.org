@@ -117,7 +117,7 @@ arithmetic that you need. Symbolics.jl is built on this foundation,
 adding the common simplification rules for real numbers, derivative
 definitions and rules for Newton differentiation, and more. However,
 if you're so inclined, SymbolicUtils.jl is open for you to define
-BraKet algebras and more.
+Bra-Ket algebras and more.
 
 ## Goals for Symbolics.jl
 
@@ -142,10 +142,10 @@ library JuMP, etc. We believe that by pooling together on Symbolics.jl,
 we can accelerate the growth of DSLs throughout the language, offering
 a way to collaborate towards a single battletested implementation.
 
-### Bridge the Gap from Computer Scientists to Scientists and Mathematicans
+### Bridge the Gap from Computer Scientists to Scientists and Mathematicians
 
 While "code" is what package developers like to see, math is what
-practioners are trained on. We are committed to bridging that gap,
+practitioners are trained on. We are committed to bridging that gap,
 making it easy to see the LaTeX-ification of the symbolic variables,
 creating informative displays in notebooks. Symbolics.jl should look
 and feel like doing math.
