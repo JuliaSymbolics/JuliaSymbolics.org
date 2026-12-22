@@ -1,0 +1,5 @@
+[files]
+extend-exclude = ["_libs"]
+
+[default.extend-words]
+Ket = "Ket"
