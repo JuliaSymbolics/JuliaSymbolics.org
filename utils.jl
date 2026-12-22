@@ -14,7 +14,7 @@ function hfun_doc(params)
     end
     txt = Markdown.plain(doc)
     # possibly further processing here
-    body = Franklin.fd2html(txt, internal=true)
+    body = Franklin.fd2html(txt, internal = true)
     return """
       <div class="docstring">
           <h2 class="doc-header" id="$fname">
